@@ -28,11 +28,6 @@ This project focuses on analyzing movie-related data using Microsoft Power BI. T
 - Visual representation of analytical findings
 - User-friendly dashboard design
 
-## 📷 Dashboard Screenshots
-
-<img width="1190" height="1322" alt="Movie Data Analysis Dashboard" src="https://github.com/user-attachments/assets/da3089ee-d5ca-4c97-9c0a-525854fb3b53" />
-
-
 ## 👨‍💻 Author
 
 **Ganavi TN**
